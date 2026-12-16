@@ -1,0 +1,8 @@
+results/
+SavedData/
+__pycache__/
+*.py[co]
+*.log
+.env*
+/新建 文本文档.txt
+/OpenBCI_GUI_3.3.2_win64.zip
